@@ -1,20 +1,20 @@
-# 🏫 School Management System (SMS)
+# School Management System (SMS)
 
 A full-stack web application designed to streamline school administration. This system enables administrators to manage student records, teacher profiles, class schedules, daily attendance, and fee collections through a modern, responsive dashboard connected to a relational MySQL database.
 
-## ✨ Project Features
+## Project Features
 
-* **📊 Interactive Dashboard:** View real-time counters for Total Students, Teachers, and Active Classes.
-* **👨‍🎓 Student Management:** Enroll students with personal details (DOB, Contact) and assign them to classes.
-* **👩‍🏫 Teacher Management:** Register teachers with subject specializations and contact info.
-* **🏫 Class Management:** Create classes and assign specific teachers to them (Foreign Key Integration).
-* **📅 Attendance System:** Mark students as Present, Absent, or Late for specific dates.
-* **💰 Fee Tracking:** Record fee payments, track due dates, and monitor payment status (Paid/Pending/Overdue).
-* **💾 Database Driven:** All data is persistently stored in a MySQL relational database.
+* **Interactive Dashboard:** View real-time counters for Total Students, Teachers, and Active Classes.
+* **Student Management:** Enroll students with personal details (DOB, Contact) and assign them to classes.
+* **Teacher Management:** Register teachers with subject specializations and contact info.
+* **Class Management:** Create classes and assign specific teachers to them (Foreign Key Integration).
+* **Attendance System:** Mark students as Present, Absent, or Late for specific dates.
+* **Fee Tracking:** Record fee payments, track due dates, and monitor payment status (Paid/Pending/Overdue).
+* **Database Driven:** All data is persistently stored in a MySQL relational database.
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 * **Frontend:** HTML5, CSS3 (Modern variables & Flexbox), JavaScript (Fetch API).
 * **Backend:** Node.js, Express.js.
@@ -23,7 +23,7 @@ A full-stack web application designed to streamline school administration. This 
 
 ---
 
-## ⚙️ Prerequisites
+## Prerequisites
 
 Before running the project, ensure you have the following installed:
 1.  **Node.js** (v14 or higher) - [Download Node.js](https://nodejs.org/)
@@ -31,7 +31,7 @@ Before running the project, ensure you have the following installed:
 
 ---
 
-## 🚀 Installation & Setup Guide
+## Installation & Setup Guide
 
 ### Step 1: Database Setup
 1.  Open your SQL management tool (e.g., **phpMyAdmin** or **MySQL Workbench**).
